@@ -7,8 +7,8 @@
 
 Официальный каталог бесплатных приложений VEYRA.
 
-![Windows](https://img.shields.io/badge/Windows-Software-00FF88?style=flat-square&logo=windows&logoColor=white&labelColor=161A22)
-![Free](https://img.shields.io/badge/Software-Free-00FF88?style=flat-square&labelColor=161A22)
+![Windows](https://img.shields.io/badge/Windows-Software-237A50?style=flat-square&logo=windows&logoColor=white&labelColor=161A22)
+![Free](https://img.shields.io/badge/Software-Free-237A50?style=flat-square&labelColor=161A22)
 
 </div>
 
@@ -27,7 +27,7 @@
 
 Автоматизированный видеоредактор: сокращение пауз, 10 пресетов монтажа, распознавание речи, субтитры и экспорт видео.
 
-[![Последний релиз](https://img.shields.io/badge/Последний-релиз-00FF88?style=for-the-badge&logo=github&logoColor=white&labelColor=161A22)](https://github.com/SisGoo/VEYRA-CUT/releases/latest)
+[![Последний релиз](https://img.shields.io/badge/Последний-релиз-237A50?style=for-the-badge&logo=github&logoColor=white&labelColor=161A22)](https://github.com/SisGoo/VEYRA-CUT/releases/latest)
 
 [Репозиторий приложения](https://github.com/SisGoo/VEYRA-CUT) · [Сообщить об ошибке](https://github.com/SisGoo/VEYRA-CUT/issues)
 
@@ -56,9 +56,9 @@
 
 ## Социальные сети
 
-[![YouTube](https://img.shields.io/badge/YouTube-SIMAVENTE-00FF88?style=for-the-badge&logo=youtube&logoColor=white&labelColor=161A22)](https://youtube.com/@simavente)
-[![Instagram](https://img.shields.io/badge/Instagram-SIMA.VENTE-00FF88?style=for-the-badge&logo=instagram&logoColor=white&labelColor=161A22)](https://instagram.com/sima.vente)
-[![Telegram](https://img.shields.io/badge/Telegram-SIMAVENTEDIY-00FF88?style=for-the-badge&logo=telegram&logoColor=white&labelColor=161A22)](https://t.me/SIMAVENTEDIY)
+[![YouTube](https://img.shields.io/badge/YouTube-SIMAVENTE-237A50?style=for-the-badge&logo=youtube&logoColor=white&labelColor=161A22)](https://youtube.com/@simavente)
+[![Instagram](https://img.shields.io/badge/Instagram-SIMA.VENTE-237A50?style=for-the-badge&logo=instagram&logoColor=white&labelColor=161A22)](https://instagram.com/sima.vente)
+[![Telegram](https://img.shields.io/badge/Telegram-SIMAVENTEDIY-237A50?style=for-the-badge&logo=telegram&logoColor=white&labelColor=161A22)](https://t.me/SIMAVENTEDIY)
 
 ---
 
