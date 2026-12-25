@@ -27,9 +27,25 @@
 
 Автоматизированный видеоредактор: сокращение пауз, 10 пресетов монтажа, распознавание речи, субтитры и экспорт видео.
 
-[![Последний релиз](https://img.shields.io/badge/Последний-релиз-237A50?style=for-the-badge&logo=github&logoColor=white&labelColor=161A22)](https://github.com/SisGoo/VEYRA-CUT/releases/latest)
+[![Скачать EXE](https://img.shields.io/badge/Скачать-EXE-237A50?style=for-the-badge&logo=windows&logoColor=white&labelColor=161A22)](https://github.com/SisGoo/VEYRA-CUT/releases/latest/download/VEYRA-CUT-Setup.exe)
 
-[Репозиторий приложения](https://github.com/SisGoo/VEYRA-CUT) · [Сообщить об ошибке](https://github.com/SisGoo/VEYRA-CUT/issues)
+[Последний релиз](https://github.com/SisGoo/VEYRA-CUT/releases/latest) · [Репозиторий приложения](https://github.com/SisGoo/VEYRA-CUT) · [Сообщить об ошибке](https://github.com/SisGoo/VEYRA-CUT/issues)
+
+</td>
+</tr>
+<tr>
+<td width="120" align="center"><img src="https://raw.githubusercontent.com/SisGoo/VEYRA-HUD/main/VEYRA-HUD.webp" width="96" alt="VEYRA HUD"></td>
+<td>
+
+### VEYRA® HUD
+
+**Windows 10/11 x64 · Бесплатно**
+
+Мониторинг FPS, времени кадра, загрузки CPU, GPU и ОЗУ. Настраиваемый игровой оверлей, четыре темы редактора; температуры CPU — при наличии Libre Hardware Monitor.
+
+[![Скачать EXE](https://img.shields.io/badge/Скачать-EXE-237A50?style=for-the-badge&logo=windows&logoColor=white&labelColor=161A22)](https://github.com/SisGoo/VEYRA-HUD/releases/latest/download/VeyraHUD-Setup-x64.exe) [![Portable ZIP](https://img.shields.io/badge/Portable-ZIP-237A50?style=for-the-badge&labelColor=161A22)](https://github.com/SisGoo/VEYRA-HUD/releases/latest/download/VeyraHUD-Portable-x64.zip)
+
+[Последний релиз](https://github.com/SisGoo/VEYRA-HUD/releases/latest) · [Репозиторий приложения](https://github.com/SisGoo/VEYRA-HUD) · [Сообщить об ошибке](https://github.com/SisGoo/VEYRA-HUD/issues)
 
 </td>
 </tr>
@@ -39,7 +55,6 @@
 
 | Приложение | Назначение | Статус |
 | --- | --- | --- |
-| **VEYRA HUD** | Мониторинг FPS, температур и производительности ПК | Ожидает публикации |
 | **VEYRA OPTIMIZER** | Автоматическая настройка графики игр под конфигурацию ПК | Концепция |
 | **VEYRA DATA RESCUE** | Поиск и резервное копирование пользовательских данных | Разработка отложена |
 | **VEXCUT** | Видеоредактор для Android | Запланировано |
@@ -49,8 +64,8 @@
 ## Как скачать приложение
 
 1. Выберите приложение в каталоге.
-2. Перейдите по ссылке «Последний релиз».
-3. Скачайте установщик из раздела Assets.
+2. Нажмите «Скачать EXE» для установки или «Portable ZIP», если доступна версия без установки.
+3. Для просмотра изменений и проверки SHA-256 откройте «Последний релиз».
 
 Ссылки на последние релизы ведут на актуальные опубликованные версии без необходимости менять адрес каталога.
 
